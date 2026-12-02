@@ -64,9 +64,16 @@ no network, no daemon, no fuss.
 - ✅ Runs on Linux and 64-bit Windows; the Windows installer and
   portable zip are cross-built from Linux ([Windows build](#windows-build))
 
-Planned: importing an ADIF file into the open log, and exporting selected
-rows as a new ADIF file. Release history is in
-[`CHANGELOG.md`](CHANGELOG.md).
+### Roadmap
+
+- 🚧 Import an ADIF file into the open log
+- 🚧 Export selected rows as a new ADIF file
+- 🚧 Batch Stamp default values — a stamp can supply a default for each
+  field, pre-filled in the prompt
+- 🚧 Batch Stamp creator — build and edit `.bst` stamps from inside the
+  app instead of by hand
+
+Release history is in [`CHANGELOG.md`](CHANGELOG.md).
 
 ![The main window showing a loaded log as an editable grid](docs/images/main-window.png)
 

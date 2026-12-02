@@ -788,7 +788,7 @@ static void action_about(G_GNUC_UNUSED GSimpleAction *action, G_GNUC_UNUSED GVar
     char *comments = g_strdup_printf("A GTK4 viewer and editor for ham radio ADIF logs.\n\n"
                                      "Hash: %s\n"
                                      "Built: %s\n\n"
-                                     "Built with GTK %u.%u.%u, released under the GNU LGPL.",
+                                     "Built with GTK %u.%u.%u (LGPL).",
                                      adifedit_git_hash(), adifedit_build_time(),
                                      gtk_get_major_version(), gtk_get_minor_version(),
                                      gtk_get_micro_version());
